@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TVBee" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:colorAccent">#F5B22B</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:defaultFocusHighlightEnabled" tools:targetApi="26" xmlns:tools="http://schemas.android.com/tools">false</item>
+    </style>
+</resources>

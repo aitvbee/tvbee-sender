@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TVBee Transfer (Proposal 15 · Neo Mascot): geometric bee with >> beam stripes and sky-blue transfer badge. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Full-bleed honey rounded square (API 19-23 clean solid fill; API 24+ uses drawable-v24 gradient) -->
+    <path
+        android:fillColor="#FFBD1B"
+        android:pathData="M28,0 H92 A28,28 0 0 1 120,28 V92 A28,28 0 0 1 92,120 H28 A28,28 0 0 1 0,92 V28 A28,28 0 0 1 28,0 Z" />
+
+    <!-- Geometric twin wings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,37 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.86"
+        android:pathData="M62,37 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0 Z" />
+
+    <!-- Obsidian-brown capsule bee body -->
+    <path
+        android:fillColor="#1A130B"
+        android:pathData="M49,42 H71 A25,25 0 0 1 71,92 H49 A25,25 0 0 1 49,42 Z" />
+
+    <!-- >> transfer chevron stripes clipped cleanly inside the capsule body -->
+    <group>
+        <clip-path android:pathData="M49,42 H71 A25,25 0 0 1 71,92 H49 A25,25 0 0 1 49,42 Z" />
+        <path
+            android:strokeColor="#FFB800"
+            android:strokeWidth="9.5"
+            android:strokeLineJoin="round"
+            android:pathData="M35,39 L47,67 L35,95" />
+        <path
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="9.5"
+            android:strokeLineJoin="round"
+            android:pathData="M52,39 L64,67 L52,95" />
+    </group>
+
+    <!-- Expressive bright eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,63 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0 Z" />
+    <path
+        android:fillColor="#1A130B"
+        android:pathData="M79,61 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0 Z" />
+
+    <!-- Bottom-right sky-blue transfer micro-badge with honey isolation ring -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M74,91 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z" />
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M77,91 a15,15 0 1 0 30,0 a15,15 0 1 0 -30,0 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M86,97 L97.5,85.5 M97.5,85.5 H89.5 M97.5,85.5 V93.5" />
+</vector>

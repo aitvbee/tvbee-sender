@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tag_scale" type="id" />
+    <item name="tag_menu" type="id" />
+    <item name="tag_color" type="id" />
+    <item name="tag_color_inv" type="id" />
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 4.4 base theme. Android 5.0+ uses the Material version in values-v21. -->
+    <style name="TVBee" parent="@android:style/Theme.Holo.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <color name="ground">#ECEAE4</color>
+</resources>
